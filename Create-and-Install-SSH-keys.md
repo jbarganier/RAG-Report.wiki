@@ -4,7 +4,7 @@ This is a quick summary of steps needed to create and install a ssh key pair for
 This is the process that worked for me on a windows 10 environment. <OSX process tbd>
 
 ## In the Git Bash tool
-0. If you don't already have it, install Git for windows (git-scm.com/download/win). This installation will include the GIT Bash utility. You will be generating the ssh keys from this command line tool, so go ahead and launch it.
+0. If you don't already have it, install Git for windows (available at https://git-scm.com/download/win). This installation will include the GIT Bash utility. You will be generating the ssh keys from this command line tool, so go ahead and launch it.
 
 1. At the Bash command prompt, type the following _(replace the email below with yours)_:
 
@@ -40,5 +40,7 @@ This is the process that worked for me on a windows 10 environment. <OSX process
 	5.  In the title field, type in something to remind you what system this key is for ("basement computer", "laptop found at starbucks", etc.)  
 	6.  In the key field, paste the contents of your clipboard.  
 	7.  Click add key.  
-	8.  Confirm by entering your github password
+	8.  Confirm by entering your github password.
+
+At this point you should beable to clone repos using ssh.
 	
