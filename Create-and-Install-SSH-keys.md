@@ -1,4 +1,5 @@
-This is a quick summary of steps needed to create and install a ssh key pair for use with github via Git Bash shell. This was mostly cribbed from https://help.github.com/articles/generating-ssh-keys/
+This is a quick summary of steps needed to create and install a ssh key pair for use with github via Git Bash shell.  
+This was mostly cribbed from https://help.github.com/articles/generating-ssh-keys/
 
 This is the process that worked for me on a windows 10 environment. <OSX process tbd>
 
@@ -36,10 +37,10 @@ This is the process that worked for me on a windows 10 environment. <OSX process
 	2.  click settings,   
 	3.  click SSH Keys,   
 	4.  click Add SSH key  	
-	5.  In the title field, type in something to remind you what system this key is for ("basement computer", "laptop found at starbucks", etc.)  
+	5.  In the title field, type in something to remind you what system this key is for ("basement computer", "laptop found at Starbucks", etc.)  
 	6.  In the key field, paste the contents of your clipboard.  
 	7.  Click add key.  
 	8.  Confirm by entering your github password.
 
-At this point you should beable to clone repos using ssh.
+At this point you should be able to clone repos using ssh.
 	
