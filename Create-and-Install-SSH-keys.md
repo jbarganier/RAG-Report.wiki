@@ -1,5 +1,4 @@
-# Create and Install SSH keys for use in GitHub
-This is a quick summary of steps needed to create and install a ssh key pair for use with github via GITBash command line. Mostly cribbed from https://help.github.com/articles/generating-ssh-keys/
+This is a quick summary of steps needed to create and install a ssh key pair for use with github via Git Bash shell. This was mostly cribbed from https://help.github.com/articles/generating-ssh-keys/
 
 This is the process that worked for me on a windows 10 environment. <OSX process tbd>
 
