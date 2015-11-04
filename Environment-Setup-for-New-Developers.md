@@ -5,7 +5,7 @@ from _[Issue #9](https://github.com/MadDonkeySoftware/RAG-Report/issues/9):_
 > * Any useful macros `section: Macros`
 > * How to fork this repo, pull down the source and configure "origin" and "upstream" remotes in git `section: basic operations`
 > * Where to download PyCharm and how to configure this app to run `section: Software`
-> * Git Bash cheat sheet (Frito has this) `section: Cheatsheets`
+> * Git Bash cheat sheet (Frito has this) `section: Command Line Reference`
 
 ***
 
@@ -15,7 +15,8 @@ from _[Issue #9](https://github.com/MadDonkeySoftware/RAG-Report/issues/9):_
 [Git for Mac](https://git-scm.com/download/mac)
 
 # Configuration
-## Installing and configuring Git Bash
+## Installing and Configuring Git Bash
++ [Wiki info on Creating and Installing SSH keys](https://github.com/jbarganier/RAG-Report/wiki/Create-and-Install-SSH-keys)
 + [Generating SSH keys](https://help.github.com/articles/generating-ssh-keys/)
 
 # Basic Operations
@@ -50,8 +51,12 @@ from _[Issue #9](https://github.com/MadDonkeySoftware/RAG-Report/issues/9):_
 >	tool = sourcetree
 >```
 
-# Other
-[Github cheatsheet](https://training.github.com/kit/downloads/github-git-cheat-sheet.pdf)
+# Command Line Reference
+source: https://docs.google.com/document/d/1kX7IeC-258lWLOelxwZ9goMWnA6P6HxXlT1Hxp5TEmg/edit?usp=sharing
+
+# Other Resources
++ [good-resources-for-learning-git-and-github](https://help.github.com/articles/good-resources-for-learning-git-and-github/)
++ [Github cheatsheet](https://training.github.com/kit/downloads/github-git-cheat-sheet.pdf)
 
 
 
