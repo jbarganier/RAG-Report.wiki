@@ -1,29 +1,56 @@
 from _[Issue #9](https://github.com/MadDonkeySoftware/RAG-Report/issues/9):_
 > Create a new wiki page that contains the information needed for a new developer to get their local environment set up. To start with this should include the following.
-> * Links to download pycharm
-> * Links to configuring Git Bash with git hub
-> * Any useful macros
-> * How to fork this repo, pull down the source and configure "origin" and "upstream" remotes in git
-> * Where to download PyCharm and how to configure this app to run
-> * Git Bash cheat sheet (Frito has this)
+> * Links to download pycharm `section: Software`
+> * Links to configuring Git Bash with git hub `section: configuration`
+> * Any useful macros `section: Macros`
+> * How to fork this repo, pull down the source and configure "origin" and "upstream" remotes in git `section: basic operations`
+> * Where to download PyCharm and how to configure this app to run `section: Software`
+> * Git Bash cheat sheet (Frito has this) `section: Cheatsheets`
 
 ***
 
-# Links
-## Software
+# Software
 [JetBrains Pycharm IDE](https://www.jetbrains.com/pycharm/)  
 [Git for Windows](https://git-scm.com/download/win)  
 [Git for Mac](https://git-scm.com/download/mac)
 
-## Configuration Infos
+# Configuration
+## Installing and configuring Git Bash
++ [Generating SSH keys](https://help.github.com/articles/generating-ssh-keys/)
 
-### Installing and configuring Git Bash
+# Basic Operations
+## fork
+## pull source
+## configure origin and upstream remotes
 
-[Generating SSH keys](https://help.github.com/articles/generating-ssh-keys/)
+# Useful Macros
+## Frito's git config and alias block
+>Here's my git config / alias block
+>```
+>[user]
+>	name = {removed}
+>	email = {removed}
+>[core]
+>	autocrlf = true
+>	excludesfile = {path/to/file}/.gitignore
+>	safecrlf = false
+>[difftool "sourcetree"]
+>	cmd = 'C:/Program Files (x86)/Beyond Compare 4/BComp.exe' \"$LOCAL\" \"$REMOTE\"
+>[mergetool "sourcetree"]
+>	cmd = 'C:/Program Files (x86)/Beyond Compare 4/BComp.exe' \"$LOCAL\" \"$REMOTE\" \"$BASE\" \"$MERGED\"
+>	trustExitCode = true
+>[alias]
+>	latest = !echo "git checkout master + git fetch upstream + git rebase upstream/master"
+>	tree = log --graph --decorate --pretty=oneline --abbrev-commit --all
+>	checkprunelocal = "!git branch --merged | grep -v \"\\*\" | egrep -v \"master\""
+>	prunelocal = "!git branch --merged | grep -v \"\\*\" | egrep -v \"master\" | xargs -n 1 git branch -d"
+>[merge]
+>    tool = sourcetree
+>[diff]
+>	tool = sourcetree
+>```
 
-
-
-### other useful docs
+# Other
 [Github cheatsheet](https://training.github.com/kit/downloads/github-git-cheat-sheet.pdf)
 
 
