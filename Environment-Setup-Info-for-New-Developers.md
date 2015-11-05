@@ -1,31 +1,21 @@
-from _[Issue #9](https://github.com/MadDonkeySoftware/RAG-Report/issues/9):_
-> Create a new wiki page that contains the information needed for a new developer to get their local environment set up. To start with this should include the following.
-> * Links to download pycharm `section: Software`
-> * Links to configuring Git Bash with git hub `section: configuration`
-> * Any useful macros `section: Macros`
-> * How to fork this repo, pull down the source and configure "origin" and "upstream" remotes in git `section: basic operations`
-> * Where to download PyCharm and how to configure this app to run `section: Software`
-> * Git Bash cheat sheet (Frito has this) `section: Command Line Reference`
 
-***
-
-# Software
+## Software
 [JetBrains Pycharm IDE](https://www.jetbrains.com/pycharm/)  
 [Git for Windows](https://git-scm.com/download/win)  
 [Git for Mac](https://git-scm.com/download/mac)
 
-# Configuration
-## Installing and Configuring Git Bash
-+ [Wiki info on Creating and Installing SSH keys](https://github.com/jbarganier/RAG-Report/wiki/Create-and-Install-SSH-keys)
+## Configuration
+### Installing and Configuring Git Bash
++ [Wiki info on Creating and Installing SSH keys](https://github.com/MadDonkeySoftware/RAG-Report/wiki/Create-and-install-SSH-keys-for-use-with-Github)
 + [Generating SSH keys](https://help.github.com/articles/generating-ssh-keys/)
 
-# Basic Operations
-## fork
-## pull source
-## configure origin and upstream remotes
+## Basic Operations
+### fork
+### pull source
+### configure origin and upstream remotes
 
-# Useful Macros
-## Frito's git config and alias block
+## Useful Macros
+### Frito's git config and alias block
 >Here's my git config / alias block
 >```
 >[user]
@@ -51,7 +41,7 @@ from _[Issue #9](https://github.com/MadDonkeySoftware/RAG-Report/issues/9):_
 >	tool = sourcetree
 >```
 
-# Command Line Reference
+## Command Line Reference
 source: https://docs.google.com/document/d/1kX7IeC-258lWLOelxwZ9goMWnA6P6HxXlT1Hxp5TEmg/edit?usp=sharing
 
 <table>
@@ -119,7 +109,8 @@ source: https://docs.google.com/document/d/1kX7IeC-258lWLOelxwZ9goMWnA6P6HxXlT1H
 		<td>&nbsp;&nbsp;&nbsp;&nbsp;If I have a binary file</td>
 		<td>git format-patch <branch> --stdout > fileName.patch</td></tr>
 </table>
-# Other Resources
+
+## Other Resources
 + [good-resources-for-learning-git-and-github](https://help.github.com/articles/good-resources-for-learning-git-and-github/)
 + [Github cheatsheet](https://training.github.com/kit/downloads/github-git-cheat-sheet.pdf)
 
