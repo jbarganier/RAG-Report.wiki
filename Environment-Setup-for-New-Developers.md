@@ -54,6 +54,71 @@ from _[Issue #9](https://github.com/MadDonkeySoftware/RAG-Report/issues/9):_
 # Command Line Reference
 source: https://docs.google.com/document/d/1kX7IeC-258lWLOelxwZ9goMWnA6P6HxXlT1Hxp5TEmg/edit?usp=sharing
 
+<table>
+	<tr>
+		<th>I want to...</td>
+		<th>git command</td></tr>
+	<tr>
+		<td>know about changes in a remote</td>
+		<td>git fetch <remote></td></tr>
+	<tr>
+		<td>know about changes in all remotes</td>
+		<td>git fetch --all</td></tr>
+	<tr>
+		<td>switch between branches</td>
+		<td>git checkout <branch name></td></tr>
+	<tr>
+		<td>create a new branch</td>
+		<td>git checkout -b <branch name></td></tr>
+	<tr>
+		<td>see what changes I have locally</td>
+		<td>git status</td></tr>
+	<tr>
+		<td colspan=2>commit the changes I have locally</td></tr>
+	<tr>
+		<td>&nbsp;&nbsp;&nbsp;&nbsp;First we "stage" our changes</td>
+		<td>git add -i or git add -A or git add .</td></tr>
+	<tr>
+		<td>   Then we commit our changes</td>
+		<td>git commit -m "<message>"</td></tr>
+	<tr>
+		<td colspan=2>add a file we missed to our last commit</td></tr>
+	<tr>
+		<td>&nbsp;&nbsp;&nbsp;&nbsp;First we "stage" our changes</td>
+		<td>git add -i or git add -A or git add .</td></tr>
+	<tr>
+		<td>&nbsp;&nbsp;&nbsp;&nbsp;Then we amend our commit</td>
+		<td>git commit --amend</td></tr>
+	<tr>
+		<td>&nbsp;&nbsp;&nbsp;&nbsp;(If in bash) Then we write the changes</td>
+		<td>:w [enter]</td></tr>
+	<tr>
+		<td>&nbsp;&nbsp;&nbsp;&nbsp;(If in bash) Lastly we close the window</td>
+		<td>:q [enter]</td></tr>
+	<tr>
+		<td>see differences of unstaged changes</td>
+		<td>git diff</td></tr>
+	<tr>
+		<td>see differences of staged changes</td>
+		<td>git diff --cached</td></tr>
+	<tr>
+		<td>see summary of differences</td>
+		<td>git diff (option) --stat</td></tr>
+	<tr>
+		<td>see differences between recent commit and commit before it</td>
+		<td>git diff HEAD~1 HEAD</td></tr>
+	<tr>
+		<td>change the parent of my branch</td>
+		<td>git rebase <commit hash> or git rebase <branch name></td></tr>
+	<tr>
+		<td colspan=2>create a file of my changes without making a commit</td></tr>
+	<tr>
+		<td>&nbsp;&nbsp;&nbsp;&nbsp;If I don’t have a binary file</td>
+		<td>git diff (options) > fileName.patch</td></tr>
+	<tr>
+		<td>&nbsp;&nbsp;&nbsp;&nbsp;If I have a binary file</td>
+		<td>git format-patch <branch> --stdout > fileName.patch</td></tr>
+</table>
 # Other Resources
 + [good-resources-for-learning-git-and-github](https://help.github.com/articles/good-resources-for-learning-git-and-github/)
 + [Github cheatsheet](https://training.github.com/kit/downloads/github-git-cheat-sheet.pdf)
